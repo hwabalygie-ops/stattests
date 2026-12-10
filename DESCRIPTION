@@ -1,0 +1,24 @@
+Package: stattests
+Title: Choix Automatique et Execution des Tests Statistiques
+Version: 0.1.0
+Authors@R: 
+    person("Lygie", "Hwaba", , "hwabalygie@gmail.com", role = c("aut", "cre"))
+Description: Etend les tests statistiques (apparies, ANOVA multi-facteurs
+    et mesures repetees, correlations, regressions, post-hoc, taille
+    d'effet et puissance) et guide le choix du test.
+License: GPL (>= 3)
+Encoding: UTF-8
+Language: fr
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 8.0.0
+Suggests: 
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Depends: 
+    R (>= 4.0.0)
+Imports: 
+    car,
+    effectsize,
+    pwr,
+    rstatix,
+    stats
