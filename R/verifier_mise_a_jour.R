@@ -8,7 +8,7 @@
 #' @export
 verifier_mise_a_jour <- function() {
   v_loc <- as.character(utils::packageVersion("stattests"))
-  url_desc <- "https://rawabout:sanitizedstattests/master/DESCRIPTION"
+  url_desc <- "https://raw.githubusercontent.com/hwabalygie-ops/stattests/master/DESCRIPTION"
   lignes <- tryCatch(readLines(url_desc, warn = FALSE), error = function(e) NULL)
   if (is.null(lignes)) {
     message("Impossible de contacter GitHub. Version locale actuelle : ", v_loc)
