@@ -1,6 +1,6 @@
 Package: stattests
 Title: Choix Automatique et Execution des Tests Statistiques
-Version: 0.1.0
+Version: 0.2.0
 Authors@R: 
     person("Lygie", "Hwaba", , "hwabalygie@gmail.com", role = c("aut", "cre"))
 Description: Etend les tests statistiques (apparies, ANOVA multi-facteurs
@@ -17,6 +17,7 @@ Config/testthat/edition: 3
 Depends: 
     R (>= 4.0.0)
 Imports: 
+    utils,
     car,
     effectsize,
     pwr,

@@ -19,3 +19,11 @@ choisir_test("continue", "categorielle", nb_groupes = 3, normal = FALSE)
 tester_apparies(d[["avant"]], d[["apres"]])
 tester_anova_multi(d, "apres", "groupe", "sexe")
 ```
+
+## Updating / Mise a jour
+
+```r
+remotes::install_github("hwabalygie-ops/stattests", upgrade = "never")
+packageVersion("stattests")
+verifier_mise_a_jour()
+```
