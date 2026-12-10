@@ -22,3 +22,5 @@ Imports:
     pwr,
     rstatix,
     stats
+URL: https://github.com/hwabalygie-ops/stattests
+BugReports: https://github.com/hwabalygie-ops/stattests/issues
